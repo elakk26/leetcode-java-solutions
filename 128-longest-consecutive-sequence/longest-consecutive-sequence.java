@@ -21,6 +21,7 @@ class Solution {
                     count++;
                 }
             }
+            
             max=Math.max(max,count);
         }
         return max;
